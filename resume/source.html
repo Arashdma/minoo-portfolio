@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Minoo Koochak Dezfuli — Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet" />
+    <!-- Print source for minoo-koochak-dezfuli-resume.pdf. Rebuild with resume/build.sh after editing. -->
+    <style>
+      @page {
+        size: A4;
+        margin: 0;
+      }
+
+      :root {
+        --ink: #111111;
+        --muted: #686868;
+        --line: #dedede;
+        --soft: #f4f4f4;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        background: #ffffff;
+        color: var(--ink);
+        font-family: "Montserrat", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 8.2pt;
+        line-height: 1.45;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      p,
+      h1,
+      h2,
+      h3,
+      dl,
+      dd {
+        margin: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .sheet {
+        display: flex;
+        flex-direction: column;
+        width: 210mm;
+        height: 297mm;
+        padding: 15mm 15mm 12mm;
+      }
+
+      /* Header */
+      .head {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8mm;
+        align-items: end;
+        padding-bottom: 6mm;
+        border-bottom: 1px solid var(--ink);
+      }
+
+      .head h1 {
+        font-size: 29pt;
+        font-weight: 500;
+        line-height: 0.95;
+        letter-spacing: -0.05em;
+      }
+
+      .head .role {
+        margin-top: 3mm;
+        color: var(--muted);
+        font-size: 8.6pt;
+      }
+
+      .contact {
+        display: grid;
+        gap: 0.6mm;
+        font-size: 7.6pt;
+        text-align: right;
+      }
+
+      .contact span {
+        color: var(--muted);
+      }
+
+      /* Body */
+      .body {
+        display: grid;
+        flex: 1;
+        grid-template-columns: 52mm 1fr;
+        gap: 9mm;
+        padding-top: 6mm;
+      }
+
+      .label {
+        margin-bottom: 2.6mm;
+        font-size: 6.6pt;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      section + section {
+        margin-top: 5.5mm;
+      }
+
+      .profile {
+        font-size: 9pt;
+        line-height: 1.5;
+      }
+
+      .entry {
+        display: grid;
+        grid-template-columns: 21mm 1fr;
+        gap: 3mm;
+        padding-block: 2mm;
+        border-top: 1px solid var(--line);
+      }
+
+      .entry:first-of-type {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      .entry dt {
+        color: var(--muted);
+        font-size: 7.4pt;
+      }
+
+      .entry strong {
+        display: block;
+        font-weight: 600;
+      }
+
+      .entry .org {
+        display: block;
+        color: var(--muted);
+      }
+
+      .entry p {
+        margin-top: 0.8mm;
+      }
+
+      .side .entry {
+        grid-template-columns: 1fr;
+        gap: 0.4mm;
+      }
+
+      .list {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .list li {
+        padding-block: 1mm;
+        border-top: 1px solid var(--line);
+      }
+
+      .list li:first-child {
+        border-top: 0;
+        padding-top: 0;
+      }
+
+      /* Selected work */
+      .work {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 3mm;
+      }
+
+      .work figure {
+        margin: 0;
+      }
+
+      .work img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        background: var(--soft);
+      }
+
+      .work figcaption {
+        padding-top: 1.4mm;
+        font-size: 7pt;
+      }
+
+      .work figcaption span {
+        display: block;
+        color: var(--muted);
+      }
+
+      .foot {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 4mm;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 6.8pt;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="sheet">
+      <header class="head">
+        <div>
+          <h1>Minoo<br />Koochak Dezfuli</h1>
+          <p class="role">Illustrator · Visual Designer · Background Artist</p>
+        </div>
+        <div class="contact">
+          <a href="https://minookoochak.ir">minookoochak.ir</a>
+          <a href="mailto:minoo.koochak@gmail.com">minoo.koochak@gmail.com</a>
+          <a href="https://www.linkedin.com/in/minoo-koochakdezfuli-47b858104/">linkedin.com/in/minoo-koochakdezfuli</a>
+          <a href="https://instagram.com/minookoochak">instagram.com/minookoochak</a>
+          <span>Tehran, Iran · Working worldwide</span>
+        </div>
+      </header>
+
+      <div class="body">
+        <aside class="side">
+          <section>
+            <h2 class="label">Disciplines</h2>
+            <ul class="list">
+              <li>Packaging Design</li>
+              <li>Brand Identity</li>
+              <li>Character Illustration</li>
+              <li>Background &amp; Environment Art</li>
+              <li>Visual Development</li>
+              <li>Art Direction</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="label">Software</h2>
+            <ul class="list">
+              <li>Adobe Photoshop</li>
+              <li>Adobe Illustrator</li>
+              <li>Toon Boom Harmony</li>
+              <li>Blender</li>
+              <li>Adobe Premiere</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="label">Education</h2>
+            <dl>
+              <div class="entry">
+                <dt>2019 — 2024</dt>
+                <dd><strong>B.A. in Sculpture</strong><span class="org">University of Tehran, Faculty of Fine Arts</span></dd>
+              </div>
+              <div class="entry">
+                <dt>2016 — 2019</dt>
+                <dd><strong>Diploma in Animation</strong><span class="org">Isfahan Fine Arts School</span></dd>
+              </div>
+              <div class="entry">
+                <dt>Courses</dt>
+                <dd><strong>Digital Painting &amp; Animation Background Design</strong><span class="org">Zima Art School</span></dd>
+              </div>
+            </dl>
+          </section>
+
+          <section>
+            <h2 class="label">Honours</h2>
+            <dl>
+              <div class="entry">
+                <dt>National</dt>
+                <dd><strong>Rank 2, National Practical Art Entrance Examination</strong></dd>
+              </div>
+              <div class="entry">
+                <dt>Animation</dt>
+                <dd><strong>1st Place (Regional) &amp; 2nd Place (Provincial)</strong><span class="org">Student 2D Traditional Animation Competition</span></dd>
+              </div>
+            </dl>
+          </section>
+
+          <section>
+            <h2 class="label">Languages</h2>
+            <p>Persian · English</p>
+          </section>
+        </aside>
+
+        <div class="main">
+          <section>
+            <h2 class="label">Profile</h2>
+            <p class="profile">
+              Illustrator and visual designer trained in sculpture and 2D animation. I bring a sculptor’s sense of weight and
+              volume and an animator’s feel for character, light and atmosphere to packaging, brand identities and
+              illustration that people want to hold and keep.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="label">Studio experience</h2>
+            <dl>
+              <div class="entry">
+                <dt>2023 — 2026</dt>
+                <dd>
+                  <strong>Background Artist</strong><span class="org">Hoorakhsh Studios</span>
+                  <p>Environmental backgrounds, mood paintings and cinematic lighting for 2D animation productions.</p>
+                </dd>
+              </div>
+              <div class="entry">
+                <dt>2024 — 2025</dt>
+                <dd>
+                  <strong>Background Artist</strong><span class="org">Gonbad Kabood Studio</span>
+                  <p>Environment concept art, background layouts and atmospheric styling for stylised 2D animation.</p>
+                </dd>
+              </div>
+              <div class="entry">
+                <dt>2024</dt>
+                <dd>
+                  <strong>2D Designer &amp; Illustrator</strong><span class="org">Bunion3D, New Zealand · Remote</span>
+                  <p>2D visual assets, character concepts and illustration design.</p>
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section>
+            <h2 class="label">Teaching</h2>
+            <dl>
+              <div class="entry">
+                <dt>2025 — 2026</dt>
+                <dd>
+                  <strong>Teacher of Scene &amp; Background Design</strong><span class="org">Kharazmi Vocational School</span>
+                  <p>Spatial design, perspective, environment painting and narrative staging for animation students.</p>
+                </dd>
+              </div>
+              <div class="entry">
+                <dt>2021 — Present</dt>
+                <dd>
+                  <strong>Specialist Art Instructor</strong><span class="org">Private practice</span>
+                  <p>Mentoring students for the National Practical Art Entrance Examination: observational drawing, visual expression and composition.</p>
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section>
+            <h2 class="label">Selected work · minookoochak.ir</h2>
+            <div class="work">
+              <figure>
+                <img src="thumbs/mimo.jpg" alt="" />
+                <figcaption>Mimo<span>Packaging · Illustration</span></figcaption>
+              </figure>
+              <figure>
+                <img src="thumbs/alef-cafe.jpg" alt="" />
+                <figcaption>Alef Cafe<span>Brand identity · Packaging</span></figcaption>
+              </figure>
+              <figure>
+                <img src="thumbs/roomina.jpg" alt="" />
+                <figcaption>Roomina<span>Brand identity</span></figcaption>
+              </figure>
+              <figure>
+                <img src="thumbs/postcards.jpg" alt="" />
+                <figcaption>Postcards<span>Illustration</span></figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <footer class="foot">
+        <span>Minoo Koochak Dezfuli</span>
+        <span>Portfolio — minookoochak.ir</span>
+      </footer>
+    </main>
+  </body>
+</html>

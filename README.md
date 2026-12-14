@@ -51,6 +51,10 @@ assets/videos/mimo/          # process time-lapses (H.264 MP4 + WebP poster)
 
 For the web, export photographs as WebP or AVIF when possible. Keep large gallery images around 1800–2400 px wide.
 
+## Resume
+
+`resume/source.html` is the print source for `resume/minoo-koochak-dezfuli-resume.pdf` (one A4 page, linked from every page's nav and footer). After editing it, run `resume/build.sh` (needs Google Chrome) and commit the regenerated PDF.
+
 ## Deploy to Vercel
 
 1. Push this folder to a GitHub repository.
